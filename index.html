@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Carnet de muscu</title>
+<style>
+body{margin:0;min-height:100vh;display:grid;place-items:center;padding:20px;box-sizing:border-box;text-align:center;font:16px/1.4 system-ui,sans-serif;background:#f2f2ee;color:#15171a}
+@media(prefers-color-scheme:dark){body{background:#101214;color:#f1f1ed}}
+a{color:#cf301d;font-weight:600}
+</style>
+</head>
+<body>
+<main>
+<h1>Connexion terminée</h1>
+<p>Cet onglet va se fermer. Sinon, ferme-le et reviens au carnet.</p>
+<p><a href="/carnet-muscu/">Ouvrir Carnet de muscu</a></p>
+</main>
+<script>
+// Onglet laissé ouvert par la fenêtre de connexion Google : on le ferme.
+// Si le navigateur refuse (page ouverte à la main), on renvoie vers l'application.
+try { window.close(); } catch (e) {}
+setTimeout(function () { location.replace('/carnet-muscu/'); }, 700);
+</script>
+</body>
+</html>
